@@ -29,3 +29,4 @@ jobs:
         with:
           name: www-posim-client-${{ runner.os }}
           path: dist/
+          retention-days: 7
